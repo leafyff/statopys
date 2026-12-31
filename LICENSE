@@ -1,0 +1,141 @@
+ЛІЦЕНЗІЯ СТАТОПИСУ
+Statopys: Universal Data Analyser
+
+© 2026 Leaf (https://github.com/leafyff). Усі права захищено.
+
+(An English version follows the Ukrainian text.)
+
+
+1. Терміни
+
+   «Автор» — власник авторських прав, зазначений вище.
+   «Код» — увесь вміст цього репозиторію: програмний код, тексти, документація
+   та оформлення.
+   «Сайт» — застосунок «Статопис», який Автор розміщує в інтернеті на основі
+   Коду.
+
+2. Користування Сайтом
+
+   Будь-хто може безоплатно користуватися Сайтом із будь-якою законною метою,
+   зокрема науковою, навчальною та комерційною. Браузер може завантажувати
+   й виконувати Код настільки, наскільки це потрібно для роботи Сайту.
+
+   Дані, які користувач відкриває на Сайті, і отримані результати (таблиці,
+   графіки, висновки, звіти) належать користувачеві. Він може вільно
+   використовувати, публікувати й поширювати ці результати.
+
+3. Використання Коду
+
+   Код відкрито лише для ознайомлення. Автор зберігає за собою всі права на
+   нього, зокрема право на комерційне використання. Без попереднього письмового
+   дозволу Автора заборонено:
+
+   а) копіювати Код повністю або частково, крім випадків із пунктів 2 і 4;
+   б) змінювати Код або створювати на його основі інші твори чи програми;
+   в) поширювати, публікувати, продавати, надавати в оренду чи субліцензувати
+      Код або його частини;
+   г) розміщувати копії Сайту на інших ресурсах або запускати на основі Коду
+      власні сервіси.
+
+   Ця ліцензія не обмежує випадків вільного використання, прямо дозволених
+   законом.
+
+4. GitHub
+
+   Умови користування GitHub дозволяють його користувачам переглядати публічні
+   репозиторії та створювати їхні форки в межах GitHub. Ця ліцензія не обмежує
+   цих прав і не надає жодних прав понад них.
+
+5. Сторонні компоненти
+
+   Бібліотеки та інші сторонні компоненти, які використовує Статопис,
+   поширюються на умовах їхніх власних ліцензій.
+
+6. Відмова від гарантій
+
+   Сайт і Код надаються «як є», без жодних гарантій, зокрема щодо точності
+   результатів та їх придатності для певної мети. Результати аналізу не є
+   медичним діагнозом, лікувальною рекомендацією чи іншою професійною
+   консультацією. Наскільки це дозволяє закон, Автор не несе відповідальності за
+   збитки, пов'язані з використанням Сайту, Коду або отриманих результатів.
+
+7. Інші дозволи
+
+   Щоб отримати дозвіл на використання, не передбачене цією ліцензією,
+   зверніться до Автора через сторінку репозиторію на GitHub.
+
+8. Мова
+
+   Якщо українська та англійська версії розходяться, перевагу має українська.
+
+
+--------------------------------------------------------------------------------
+
+STATOPYS LICENSE
+Statopys: Universal Data Analyser
+
+© 2026 Leaf (https://github.com/leafyff). All rights reserved.
+
+
+1. Definitions
+
+   "Author" means the copyright holder named above.
+   "Code" means the entire content of this repository: source code, texts,
+   documentation and design.
+   "Site" means the Statopys application that the Author publishes online from
+   the Code.
+
+2. Using the Site
+
+   Anyone may use the Site free of charge for any lawful purpose, including
+   research, education and commercial work. A browser may download and run the
+   Code to the extent needed for the Site to function.
+
+   The data a user opens on the Site and the results obtained (tables, charts,
+   conclusions, reports) belong to the user, who may freely use, publish and
+   share those results.
+
+3. Using the Code
+
+   The Code is made available for viewing only. The Author reserves all rights
+   in it, including the right of commercial use. Without the Author's prior
+   written permission, you may not:
+
+   a) copy the Code in whole or in part, except as described in sections 2
+      and 4;
+   b) modify the Code or create other works or software based on it;
+   c) distribute, publish, sell, rent or sublicense the Code or any part of it;
+   d) host copies of the Site elsewhere or run your own services based on the
+      Code.
+
+   This license does not limit any use that is expressly permitted by law
+   without the Author's consent.
+
+4. GitHub
+
+   GitHub's Terms of Service allow its users to view public repositories and to
+   fork them within GitHub. This license does not limit those rights and grants
+   none beyond them.
+
+5. Third-party components
+
+   Libraries and other third-party components used by Statopys are distributed
+   under their own licenses.
+
+6. Disclaimer
+
+   The Site and the Code are provided "as is", without warranty of any kind,
+   including as to the accuracy of results or their fitness for a particular
+   purpose. Results are not a medical diagnosis, treatment recommendation or
+   other professional advice. To the extent permitted by law, the Author is not
+   liable for damages arising from the use of the Site, the Code or the results
+   obtained.
+
+7. Other permissions
+
+   To request permission for a use not covered by this license, contact the
+   Author through the repository page on GitHub.
+
+8. Language
+
+   If the Ukrainian and English versions differ, the Ukrainian version prevails.

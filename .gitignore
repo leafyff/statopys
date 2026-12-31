@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Зібраний сайт
+_site/
+
+# Локальні набори даних: можуть містити персональні чи медичні дані
+/data/
+
+# Секрети
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Редактори та інструменти
+.idea/
+.vscode/
+.claude/
+*.swp
+
+# Операційні системи
+.DS_Store
+Thumbs.db
+desktop.ini

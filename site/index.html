@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Статопис</title>
+    <meta
+      name="description"
+      content="Statopys: Universal Data Analyser. Статистичний аналіз даних у браузері: файли не залишають ваш комп'ютер."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%230072b2' d='M1 9h3v6H1zM6 5h3v10H6zM11 1h3v14h-3z'/></svg>"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.css"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      #loading {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: grid;
+        place-content: center;
+        padding: 1.5rem;
+        background: Canvas;
+        color: CanvasText;
+        font: 1rem/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+      #loading[hidden] {
+        display: none;
+      }
+      #loading strong {
+        font-size: 1.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading" role="status">
+      <strong>Статопис</strong>
+      <span id="loading-text">Завантаження. Зазвичай це триває до хвилини.</span>
+    </div>
+    <div id="root"></div>
+    <noscript>Для роботи Статопису потрібно ввімкнути JavaScript.</noscript>
+    <script type="module">
+      const { wheel, requirements, ...options } = __BUILD__;
+
+      try {
+        const { mount } = await import(
+          "https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.js"
+        );
+        const app = mount(
+          {
+            ...options,
+            requirements: [...requirements, new URL(wheel, document.baseURI).href],
+            disableProgressToasts: true,
+          },
+          document.getElementById("root"),
+        );
+        // Публічний API stlite не повідомляє про збій запуску, лише події внутрішнього ядра.
+        await new Promise((resolve, reject) => {
+          app._kernel.addEventListener("loadFinished", resolve);
+          app._kernel.addEventListener("loadError", (event) => reject(event.detail));
+        });
+        document.getElementById("loading").hidden = true;
+      } catch (error) {
+        console.error(error);
+        document.getElementById("loading-text").textContent =
+          "Не вдалося запустити застосунок. Перевірте з'єднання з інтернетом і оновіть сторінку.";
+      }
+    </script>
+  </body>
+</html>

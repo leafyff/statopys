@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "statopys"
+version = "0.1.0"
+description = "Statopys: Universal Data Analyser — обчислювальне ядро"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "LicenseRef-Statopys"
+license-files = ["LICENSE"]
+classifiers = ["Private :: Do Not Upload"]
+dependencies = [
+  "numpy",
+  "openpyxl",
+  "pandas",
+  "plotly",
+  "scipy",
+  "statsmodels",
+]
+
+[project.optional-dependencies]
+app = ["streamlit"]
+dev = ["mypy", "playwright", "pytest", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["statopys"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not browser'"
+markers = ["browser: перевіряє зібраний сайт у справжньому браузері"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY", "PD", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.mypy]
+files = ["statopys", "app", "scripts", "tests"]
+disallow_untyped_defs = true
+explicit_package_bases = true
+ignore_missing_imports = true
